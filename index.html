@@ -69,6 +69,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .band h3{color:var(--ink)}
 .band p{margin:0;opacity:.88}
 .band-sec{padding:44px 0}
+.zones{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.regions{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.regions li{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:4px;padding:14px 18px;font-family:var(--head);font-weight:600}
+.zones .more{margin:0;color:var(--steel)}
 .why{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
 .why .btn{margin-top:8px}
 .reasons{counter-reset:r;border-top:2px solid var(--ink)}
@@ -114,6 +118,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   .services{grid-template-columns:1fr}.service,.service:not(:nth-child(2n+1)){padding:22px 0;border-left:0}
   .steps{grid-template-columns:1fr 1fr}
   form{grid-template-columns:1fr}
+  .zones{grid-template-columns:1fr;gap:24px}
   .why{grid-template-columns:1fr;gap:28px}
   .prices{grid-template-columns:1fr}
   section{padding:52px 0}
@@ -145,8 +150,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap hero-grid">
     <div>
       <h1>Achetez votre propriété en sachant ce qu’elle cache.</h1>
-      <p class="lead">Inspection préachat de bâtiments d’habitation au Québec, selon la norme BNQ 3009-500. Rapport clair et détaillé, avec photos, livré en 24 à 48 h, en français ou en anglais.</p>
-      <p class="motto">« J’inspecte votre future propriété comme si c’était la mienne. »</p>
+      <p class="lead">Inspection préachat de bâtiments d’habitation partout au Québec, selon la norme BNQ 3009-500. Rapport clair et détaillé, avec photos, livré en 24 à 48 h, en français ou en anglais.</p>
+      <p class="motto">« Nous inspectons votre future propriété comme si c’était la nôtre. »</p>
       <div class="cta-row">
         <a class="btn" href="#contact">Réserver une inspection</a>
         <a class="btn ghost" href="tel:+14388758081">Appeler le 438 875-8081</a>
@@ -274,7 +279,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section id="avis" class="alt">
+<section id="zones" class="alt">
+  <div class="wrap zones">
+    <div>
+      <h2>Partout au Québec</h2>
+      <p>Nous nous déplaçons dans toute la province pour inspecter la propriété que vous souhaitez acheter ou vendre.</p>
+    </div>
+    <div>
+      <ul class="regions">
+        <li>Grand Montréal</li>
+        <li>Montérégie</li>
+        <li>Laurentides</li>
+        <li>Outaouais</li>
+      </ul>
+      <p class="more">Et partout ailleurs au Québec. Contactez-nous pour connaître nos disponibilités dans votre secteur.</p>
+    </div>
+  </div>
+</section>
+
+<section id="avis">
   <div class="wrap">
     <h2>Ce que disent nos clients</h2>
     <div class="quotes">
@@ -285,7 +308,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section id="faq">
+<section id="faq" class="alt">
   <div class="wrap">
     <h2>Questions fréquentes</h2>
     <details><summary>Que comprend une inspection ?</summary><p>L’inspection suit la norme BNQ 3009-500 : examen visuel des composants accessibles, dont la toiture, l’extérieur, l’intérieur, la structure, l’électricité, la plomberie, le chauffage, le grenier et la fondation.</p></details>
@@ -295,7 +318,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section id="contact" class="alt">
+<section id="contact">
   <div class="wrap contact">
     <div>
       <h2>Demandez votre soumission</h2>
